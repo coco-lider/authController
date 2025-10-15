@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "full_name": "umid tuxtayev",
+        "username": "umid",
+        "email": "umidtuxtyev@gmail.com",
+        "password": "umid123"
+    },
+    {
+        "id": 2,
+        "full_name": "umid tuxtayev",
+        "username": "umid1",
+        "email": "umidtuxtyev1@gmail.com",
+        "password": "umid123"
+    }
+]
